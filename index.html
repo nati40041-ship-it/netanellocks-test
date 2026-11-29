@@ -512,6 +512,17 @@
       0%,100% { box-shadow: 0 4px 20px rgba(232,160,32,0.4); transform: scale(1); }
       50%      { box-shadow: 0 4px 36px rgba(232,160,32,0.75); transform: scale(1.04); }
     }
+
+    /* line icons */
+    .ic { width: 1.1em; height: 1.1em; display: inline-block; vertical-align: -0.18em; flex-shrink: 0;
+          fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .srv-icon .ic { width: 26px; height: 26px; color: var(--gold); vertical-align: middle; }
+    .tb-icon .ic { width: 18px; height: 18px; color: var(--gold); vertical-align: middle; }
+    .sf-icon .ic { width: 26px; height: 26px; color: var(--gold); }
+    .area-card .ic { color: var(--gold); }
+    .about-tag .ic { color: #16a34a; }
+    .nav-logo-sub { font-size: 12px; font-weight: 700; color: rgba(255,255,255,.85); margin-top: 2px; letter-spacing: .3px; }
+
     /* ── SPLASH SCREEN ── */
     /* Hide body until splash done */
     body.splash-active > *:not(#splash) {
@@ -801,6 +812,7 @@
 
 <!-- TOP NAV -->
 <nav class="top-nav">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M11.4 11.6 21 2"/><path d="M15.5 7.5l3 3"/><path d="M18 5l3 3"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol><symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><path d="M7 7h.01"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol><symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol><symbol id="i-candle" viewBox="0 0 24 24"><path d="M12 2.5c1.6 1.8 1.8 3.3 0 4.8-1.8-1.5-1.6-3 0-4.8z"/><rect x="9" y="9.5" width="6" height="11.5" rx="1"/><path d="M6.5 21h11"/></symbol><symbol id="i-safe" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M12 8v1.5M12 14.5V16M8 12h1.5M14.5 12H16"/></symbol><symbol id="i-door" viewBox="0 0 24 24"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><path d="M3 21h18"/><path d="M14.5 12h.01"/></symbol><symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M6.5 8.5a6.2 6.2 0 0 1 11 3.5c0 2.6-.4 5-1.2 7.2"/><path d="M4.2 12.5c0-1.4.3-2.7.9-3.8"/><path d="M8.6 12a3.4 3.4 0 0 1 6.8 0c0 3-.6 5.7-1.8 8"/><path d="M12 12c0 3.3-.8 6.1-2.4 8.6"/><path d="M7 15.6c-.3 1.6-.9 3-1.7 4.2"/></symbol><symbol id="i-keypad" viewBox="0 0 24 24" fill="currentColor" stroke="none"><circle cx="6" cy="4" r="1.3"/><circle cx="12" cy="4" r="1.3"/><circle cx="18" cy="4" r="1.3"/><circle cx="6" cy="9.5" r="1.3"/><circle cx="12" cy="9.5" r="1.3"/><circle cx="18" cy="9.5" r="1.3"/><circle cx="6" cy="15" r="1.3"/><circle cx="12" cy="15" r="1.3"/><circle cx="18" cy="15" r="1.3"/><circle cx="12" cy="20.5" r="1.3"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></symbol><symbol id="i-face" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></symbol><symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-6-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></symbol></svg>
   <div class="nav-logo">
     <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px;flex-shrink:0;">
       <rect x="14" y="6" width="24" height="24" rx="12" fill="none" stroke="#e8a020" stroke-width="5"/>
@@ -809,11 +821,10 @@
       <circle cx="26" cy="35" r="5" fill="#0a1f3c"/>
       <rect x="23.5" y="38" width="5" height="6" rx="1" fill="#0a1f3c"/>
     </svg>
-    <div style="font-family:Montserrat,sans-serif;font-weight:900;font-size:16px;letter-spacing:1px;color:white;">NETANEL <span style="color:#e8a020;">LOCKS</span></div>
-  </div>
+    <div style="display:flex;flex-direction:column;align-items:center;line-height:1.15;"><div style="font-family:Montserrat,sans-serif;font-weight:900;font-size:16px;letter-spacing:1px;color:white;">NETANEL <span style="color:#e8a020;">LOCKS</span></div><div class="nav-logo-sub">נתנאל המנעולן</div></div>
   </div>
   <div class="nav-btns">
-    <a class="nb-call btn-call-pulse" href="tel:0548359774"><span class="phone-animate">📞 054-835-9774</span></a>
+    <a class="nb-call btn-call-pulse" href="tel:0548359774"><span class="phone-animate"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> 054-835-9774</span></a>
     <a class="nb-wa" href="https://wa.me/972548359774?text=היי%20נתנאל%2C%20אני%20צריך%20מנעולן." target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> וואטסאפ</a>
   </div>
 </nav>
@@ -833,7 +844,7 @@
   <div class="slider-dots" id="sliderDots"></div>
   <div class="particles-wrap" id="particles"></div>
   <div class="hero-inner">
-    <div class="hero-badge">🔑 נתנאל המנעולן | שירות מנעולנות 24/6</div>
+    <div class="hero-badge"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg> נתנאל המנעולן | שירות מנעולנות 24/6</div>
     <h1>נתנאל המנעולן –<br><em>מנעולן שפותר כל בעיה – מהר ובמקצועיות</em></h1>
     <p class="hero-sub">שירות אמין באזור השרון | הגעה מהירה | פתרונות נעילה מתקדמים לבית ולעסק</p>
 
@@ -857,7 +868,7 @@
     </div>
 
     <div class="hero-btns">
-      <a class="btn btn-call btn-call-pulse" href="tel:0548359774" aria-label="התקשר לנתנאל המנעולן עכשיו">📞 התקשר עכשיו</a>
+      <a class="btn btn-call btn-call-pulse" href="tel:0548359774" aria-label="התקשר לנתנאל המנעולן עכשיו"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> התקשר עכשיו</a>
       <a class="btn btn-wa" href="https://wa.me/972548359774?text=היי%20נתנאל%2C%20אני%20צריך%20מנעולן." target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> שלח הודעה בוואטסאפ</a>
     </div>
   </div>
@@ -867,31 +878,31 @@
 <div class="trust-bar">
   <div class="trust-bar-inner">
     <div class="tb-item reveal">
-      <div class="tb-icon">⚡</div>
+      <div class="tb-icon"><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg></div>
       <div class="tb-text"><strong>הגעה מהירה</strong><span>זמינות גבוהה 24/6</span></div>
     </div>
     <div class="tb-item reveal reveal-delay-1">
-      <div class="tb-icon">🔒</div>
+      <div class="tb-icon"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></div>
       <div class="tb-text"><strong>פריצה ללא נזק</strong><span>שמירה על הדלת</span></div>
     </div>
     <div class="tb-item reveal reveal-delay-2">
-      <div class="tb-icon">🎖️</div>
+      <div class="tb-icon"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></div>
       <div class="tb-text"><strong>מנעולן מוסמך</strong><span>תעודה רשמית</span></div>
     </div>
     <div class="tb-item reveal reveal-delay-3">
-      <div class="tb-icon">💰</div>
+      <div class="tb-icon"><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg></div>
       <div class="tb-text"><strong>מחיר הוגן</strong><span>שקוף מראש</span></div>
     </div>
     <div class="tb-item reveal reveal-delay-4">
-      <div class="tb-icon">📱</div>
+      <div class="tb-icon"><svg class="ic" aria-hidden="true"><use href="#i-smartphone"/></svg></div>
       <div class="tb-text"><strong>מנעולים חכמים</strong><span>התקנה מקצועית</span></div>
     </div>
     <div class="tb-item reveal reveal-delay-5">
-      <div class="tb-icon">🏅</div>
+      <div class="tb-icon"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></div>
       <div class="tb-text"><strong>ניסיון רב שנים</strong><span>מקצועיות מוכחת</span></div>
     </div>
     <div class="tb-item reveal reveal-delay-6">
-      <div class="tb-icon">🛡️</div>
+      <div class="tb-icon"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></div>
       <div class="tb-text"><strong>אחריות על כל עבודה</strong><span>12 חודש על התקנות</span></div>
     </div>
   </div>
@@ -904,41 +915,41 @@
     <p class="sec-label">מה אני עושה</p>
     <h2 class="sec-title">שירותי מנעולנות</h2>
     <p style="text-align:center;font-size:17px;color:var(--gray);max-width:700px;margin:-20px auto 28px;line-height:1.8;">
-  בין אם זה דחוף או מתוכנן – אם זה קשור לנעילה, נתנאל יטפל בזה 🔑
+  בין אם זה דחוף או מתוכנן – אם זה קשור לנעילה, נתנאל יטפל בזה
 </p>
 <div class="srv-grid">
       <a class="srv-card reveal" href="porzat-dlatot.html" style="display:block;text-decoration:none;color:inherit;">
-        <div class="srv-icon">🔑</div>
+        <div class="srv-icon"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg></div>
         <h3>פריצת דלתות</h3>
         <p>ננעלתם? פריצה מקצועית ללא נזק – לכל סוג דלת ומנגנון.</p>
         <div style="margin-top:10px;font-size:12px;color:var(--gold);font-weight:700;">לפרטים ←</div>
       </a>
       <a class="srv-card reveal reveal-delay-1" href="tsilindrim.html" style="display:block;text-decoration:none;color:inherit;">
-        <div class="srv-icon">🛠️</div>
+        <div class="srv-icon"><svg class="ic" aria-hidden="true"><use href="#i-wrench"/></svg></div>
         <h3>צילינדרים ופרזול</h3>
         <p>החלפת צילינדרים, מגן צילינדר, תיקון מנגנונים, ידיות ומחזיר שמן.</p>
         <div style="margin-top:10px;font-size:12px;color:var(--gold);font-weight:700;">לפרטים ←</div>
       </a>
       <a class="srv-card reveal reveal-delay-2" href="manulim-hachamim.html" style="display:block;text-decoration:none;color:inherit;">
-        <div class="srv-icon">📱</div>
+        <div class="srv-icon"><svg class="ic" aria-hidden="true"><use href="#i-smartphone"/></svg></div>
         <h3>מנעולים חכמים</h3>
         <p>שדרוג לטכנולוגיית נעילה חכמה – ללא מפתח, עם שליטה מהטלפון.</p>
         <div style="margin-top:10px;font-size:12px;color:var(--gold);font-weight:700;">לפרטים ←</div>
       </a>
       <a class="srv-card reveal reveal-delay-3" href="manulei-shabbat.html" style="display:block;text-decoration:none;color:inherit;">
-        <div class="srv-icon">🕯️</div>
+        <div class="srv-icon"><svg class="ic" aria-hidden="true"><use href="#i-candle"/></svg></div>
         <h3>מנעולי שבת</h3>
         <p>מנעול שבת מכני עם קוד, ומנעולים חכמים עם מצב שבת.</p>
         <div style="margin-top:10px;font-size:12px;color:var(--gold);font-weight:700;">לפרטים ←</div>
       </a>
       <a class="srv-card reveal reveal-delay-4" href="manul-kasefet.html" style="display:block;text-decoration:none;color:inherit;">
-        <div class="srv-icon">🔐</div>
+        <div class="srv-icon"><svg class="ic" aria-hidden="true"><use href="#i-safe"/></svg></div>
         <h3>מנעול כספת לדלת</h3>
         <p>התקנת מנעולי כספת בדלת ופריצת מנעול כספת.</p>
         <div style="margin-top:10px;font-size:12px;color:var(--gold);font-weight:700;">לפרטים ←</div>
       </a>
       <a class="srv-card reveal reveal-delay-5" href="dlatot-ve-tosafot.html" style="display:block;text-decoration:none;color:inherit;">
-        <div class="srv-icon">🚪</div>
+        <div class="srv-icon"><svg class="ic" aria-hidden="true"><use href="#i-door"/></svg></div>
         <h3>דלתות פנים, בריחים ותיבות דואר</h3>
         <p>מנעולים לדלתות פנים ושירותים, בריחים, מנעולי עזר ותיבות דואר.</p>
         <div style="margin-top:10px;font-size:12px;color:var(--gold);font-weight:700;">לפרטים ←</div>
@@ -959,14 +970,14 @@
     </p>
 
     <div class="smart-features">
-      <div class="sf-item reveal"><span class="sf-icon">👆</span><span>טביעת אצבע</span></div>
-      <div class="sf-item reveal reveal-delay-1"><span class="sf-icon">🔢</span><span>קוד אישי</span></div>
-      <div class="sf-item reveal reveal-delay-2"><span class="sf-icon">📱</span><span>אפליקציה בטלפון</span></div>
-      <div class="sf-item reveal reveal-delay-3"><span class="sf-icon">💳</span><span>כרטיס חכם</span></div>
-      <div class="sf-item reveal reveal-delay-4"><span class="sf-icon">👤</span><span>זיהוי פנים</span></div>
-      <div class="sf-item reveal reveal-delay-5"><span class="sf-icon">✋</span><span>סורק כף יד</span></div>
-      <div class="sf-item reveal reveal-delay-6"><span class="sf-icon">🔑</span><span>מפתח רגיל לגיבוי</span></div>
-      <div class="sf-item reveal"><span class="sf-icon">🏠</span><span>לבית ולעסק</span></div>
+      <div class="sf-item reveal"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-fingerprint"/></svg></span><span>טביעת אצבע</span></div>
+      <div class="sf-item reveal reveal-delay-1"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-keypad"/></svg></span><span>קוד אישי</span></div>
+      <div class="sf-item reveal reveal-delay-2"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-smartphone"/></svg></span><span>אפליקציה בטלפון</span></div>
+      <div class="sf-item reveal reveal-delay-3"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></span><span>כרטיס חכם</span></div>
+      <div class="sf-item reveal reveal-delay-4"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-face"/></svg></span><span>זיהוי פנים</span></div>
+      <div class="sf-item reveal reveal-delay-5"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-hand"/></svg></span><span>סורק כף יד</span></div>
+      <div class="sf-item reveal reveal-delay-6"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg></span><span>מפתח רגיל לגיבוי</span></div>
+      <div class="sf-item reveal"><span class="sf-icon"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg></span><span>לבית ולעסק</span></div>
     </div>
 
     <div class="smart-gallery">
@@ -984,12 +995,12 @@
     <!-- /BRANDS -->
 
     <div class="shabbat-note" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני שומר שבת ואשמח לקבל פרטים על מנעולים המתאימים לשבת.'), '_blank')" style="cursor:pointer;">
-      ✡️ מותאם לשומרי שבת – פתיחה ללא חילול שבת ✡️
-      <div style="margin-top:8px;font-size:12px;color:rgba(255,255,255,0.7);font-weight:700;">לחץ לפרטים נוספים 💬</div>
+      <svg class="ic" aria-hidden="true"><use href="#i-candle"/></svg> מותאם לשומרי שבת – פתיחה ללא חילול שבת
+      <div style="margin-top:8px;font-size:12px;color:rgba(255,255,255,0.7);font-weight:700;"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg> לחץ לפרטים נוספים</div>
     </div>
 
     <div class="smart-cta">
-      <a class="btn btn-call btn-call-pulse" href="tel:0548359774" style="display:inline-flex;">📞 התקשר לתיאום התקנה ופרטים נוספים</a>
+      <a class="btn btn-call btn-call-pulse" href="tel:0548359774" style="display:inline-flex;"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> התקשר לתיאום התקנה ופרטים נוספים</a>
     </div>
   </div>
 </section>
@@ -1004,34 +1015,34 @@
       <!-- זמין לחירום -->
       <div>
         <div style="text-align:center;margin-bottom:14px;">
-          <span style="background:#dc2626;color:white;padding:6px 16px;border-radius:999px;font-size:13px;font-weight:800;">🚨 זמין לחירום</span>
+          <span style="background:#dc2626;color:white;padding:6px 16px;border-radius:999px;font-size:13px;font-weight:800;"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg> זמין לחירום</span>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;">
-          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מכפר סבא ואני צריך מנעולן עכשיו.'), '_blank')">📍 כפר סבא</div>
-          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מרעננה ואני צריך מנעולן עכשיו.'), '_blank')">📍 רעננה</div>
-          <div class="area-card reveal reveal-delay-3" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מהוד השרון ואני צריך מנעולן עכשיו.'), '_blank')">📍 הוד השרון</div>
-          <div class="area-card reveal reveal-delay-4" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מהרצליה ואני צריך מנעולן עכשיו.'), '_blank')">📍 הרצליה</div>
-          <div class="area-card reveal reveal-delay-5" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מצור יגאל ואני צריך מנעולן עכשיו.'), '_blank')">📍 צור יגאל</div>
-          <div class="area-card reveal reveal-delay-6" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מנווה ימין ואני צריך מנעולן עכשיו.'), '_blank')">📍 נווה ימין</div>
-          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני ממתן ואני צריך מנעולן עכשיו.'), '_blank')">📍 מתן</div>
-          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מתל מונד ואני צריך מנעולן עכשיו.'), '_blank')">📍 תל מונד</div>
+          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מכפר סבא ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> כפר סבא</div>
+          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מרעננה ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> רעננה</div>
+          <div class="area-card reveal reveal-delay-3" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מהוד השרון ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> הוד השרון</div>
+          <div class="area-card reveal reveal-delay-4" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מהרצליה ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> הרצליה</div>
+          <div class="area-card reveal reveal-delay-5" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מצור יגאל ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> צור יגאל</div>
+          <div class="area-card reveal reveal-delay-6" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מנווה ימין ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> נווה ימין</div>
+          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני ממתן ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> מתן</div>
+          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מתל מונד ואני צריך מנעולן עכשיו.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> תל מונד</div>
         </div>
       </div>
 
       <!-- בתיאום מראש בלבד -->
       <div>
         <div style="text-align:center;margin-bottom:14px;">
-          <span style="background:#e8a020;color:#0a1f3c;padding:6px 16px;border-radius:999px;font-size:13px;font-weight:800;">📅 בתיאום מראש בלבד</span>
+          <span style="background:#e8a020;color:#0a1f3c;padding:6px 16px;border-radius:999px;font-size:13px;font-weight:800;"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg> בתיאום מראש בלבד</span>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;">
-          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מרמת השרון ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 רמת השרון</div>
-          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מפתח תקווה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 פתח תקווה</div>
-          <div class="area-card reveal reveal-delay-3" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מנתניה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 נתניה</div>
-          <div class="area-card reveal reveal-delay-4" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מכפר יונה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 כפר יונה</div>
-          <div class="area-card reveal reveal-delay-5" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מחדרה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 חדרה</div>
-          <div class="area-card reveal reveal-delay-6" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מרמת גן ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 רמת גן</div>
-          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מבני ברק ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 בני ברק</div>
-          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מגבעתיים ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')">📍 גבעתיים</div>
+          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מרמת השרון ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> רמת השרון</div>
+          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מפתח תקווה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> פתח תקווה</div>
+          <div class="area-card reveal reveal-delay-3" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מנתניה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> נתניה</div>
+          <div class="area-card reveal reveal-delay-4" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מכפר יונה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> כפר יונה</div>
+          <div class="area-card reveal reveal-delay-5" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מחדרה ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> חדרה</div>
+          <div class="area-card reveal reveal-delay-6" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מרמת גן ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> רמת גן</div>
+          <div class="area-card reveal reveal-delay-1" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מבני ברק ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> בני ברק</div>
+          <div class="area-card reveal reveal-delay-2" style="text-align:right;cursor:pointer;" onclick="window.open('https://wa.me/972548359774?text=' + encodeURIComponent('היי נתנאל, אני מגבעתיים ואשמח לבדוק זמינות ולתאם עבודה.'), '_blank')"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> גבעתיים</div>
         </div>
       </div>
 
@@ -1040,7 +1051,7 @@
       <p style="font-size:16px;color:var(--gray);margin-bottom:16px;">
         לאזורים נוספים באזור השרון – נשמח לבדוק זמינות עבורך
       </p>
-      <a class="btn btn-call btn-call-pulse" href="tel:0548359774" aria-label="התקשר לבדיקת זמינות">📞 התקשר לבדיקת זמינות</a>
+      <a class="btn btn-call btn-call-pulse" href="tel:0548359774" aria-label="התקשר לבדיקת זמינות"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> התקשר לבדיקת זמינות</a>
     </div>
   </div>
 </section>
@@ -1068,9 +1079,9 @@
           מתמחה גם בהתקנת מנעולים חכמים מתקדמים – פתרון מודרני לבית ולעסק עם שליטה מלאה על הכניסה.
         </p>
         <div class="about-tags">
-          <span class="about-tag">✅ מנעולן מוסמך</span>
-          <span class="about-tag">✅ ניסיון רב</span>
-          <span class="about-tag">✅ שירות 24/6</span>
+          <span class="about-tag"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> מנעולן מוסמך</span>
+          <span class="about-tag"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> ניסיון רב</span>
+          <span class="about-tag"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> שירות 24/6</span>
         </div>
       </div>
     </div>
@@ -1131,7 +1142,7 @@
             <input type="text" id="f-type" placeholder="תאר בקצרה את הבעיה או העבודה..."/>
           </div>
           <div class="form-row">
-            <label>מתי נוח לכם שנחזור? ⏰</label>
+            <label><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg> מתי נוח לכם שנחזור?</label>
             <select id="f-timing">
               <option value="">בחר שעה מועדפת...</option>
               <option>בוקר (08:00–12:00)</option>
@@ -1146,18 +1157,18 @@
           </div>
           <div class="form-check form-full">
             <input type="checkbox" id="f-smart" />
-            <label for="f-smart">📱 מעוניין בהצעת מחיר למנעול חכם <span>(ללא מפתח, שליטה מהטלפון)</span></label>
+            <label for="f-smart"><svg class="ic" aria-hidden="true"><use href="#i-smartphone"/></svg> מעוניין בהצעת מחיר למנעול חכם <span>(ללא מפתח, שליטה מהטלפון)</span></label>
           </div>
         </div>
         <div class="form-check form-full" style="background:rgba(10,31,60,0.04);border-color:#dde6f0;">
           <input type="checkbox" id="f-privacy" required/>
           <label for="f-privacy">קראתי ואני מסכים/ה ל<a href="#privacy-policy" style="color:var(--navy);text-decoration:underline;">מדיניות הפרטיות</a> ולשימוש בפרטיי ליצירת קשר בלבד</label>
         </div>
-        <button class="btn-form-submit" onclick="submitLead()">📩 שלחו פרטים ונחזור אליכם</button>
+        <button class="btn-form-submit" onclick="submitLead()"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg> שלחו פרטים ונחזור אליכם</button>
         <p class="form-note">* שדה חובה | ניצור קשר בהקדם האפשרי</p>
       </div>
       <div class="form-success" id="formSuccess">
-        ✅ תודה רבה! קיבלנו את פנייתך 🙏<br><span style="font-size:15px;font-weight:600;color:#16a34a;">נתנאל יחזור אליך בהקדם 📞</span>
+        <svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> תודה רבה! קיבלנו את פנייתך<br><span style="font-size:15px;font-weight:600;color:#16a34a;">נתנאל יחזור אליך בהקדם</span>
       </div>
     </div>
   </div>
@@ -1185,7 +1196,7 @@
   <h2>ננעלתם מחוץ לבית?</h2>
   <p>במקרים דחופים – ניתן ליצור קשר ישירות עם נתנאל</p>
   <div class="hero-btns">
-    <a class="btn btn-call btn-call-pulse" href="tel:0548359774" aria-label="התקשר לנתנאל המנעולן עכשיו">📞 התקשר עכשיו</a>
+    <a class="btn btn-call btn-call-pulse" href="tel:0548359774" aria-label="התקשר לנתנאל המנעולן עכשיו"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> התקשר עכשיו</a>
     <a class="btn btn-wa" href="https://wa.me/972548359774?text=היי%20נתנאל%2C%20אני%20צריך%20מנעולן." target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> שלח הודעה בוואטסאפ</a>
   </div>
 </section>
@@ -1224,7 +1235,7 @@
 
 <!-- MOBILE BOTTOM BAR -->
 <div class="mobile-bar">
-  <a class="mb-call btn-call-pulse" href="tel:0548359774">📞 התקשר</a>
+  <a class="mb-call btn-call-pulse" href="tel:0548359774"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> התקשר</a>
   <a class="mb-wa" href="https://wa.me/972548359774?text=היי%20נתנאל%2C%20אני%20צריך%20מנעולן." target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> וואטסאפ</a>
 </div>
 
