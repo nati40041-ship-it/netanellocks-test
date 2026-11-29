@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://netanellocks.co.il/sitemap.xml

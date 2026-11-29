@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>מנעולים לדלתות פנים, בריחים ותיבות דואר | נתנאל המנעולן</title>
+<meta name="description" content="מנעולים לדלתות פנים ולחדרי שירותים, בריחים ומנעולי עזר ומנעולים לתיבות דואר – בשרון ובמרכז. 12 חודשי אחריות על ההתקנה."/>
+<link rel="canonical" href="https://netanellocks.co.il/dlatot-ve-tosafot.html"/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:title" content="מנעולים לדלתות פנים, בריחים ותיבות דואר | נתנאל המנעולן"/><meta property="og:description" content="מנעולים לדלתות פנים ולחדרי שירותים, בריחים ומנעולי עזר ומנעולים לתיבות דואר – בשרון ובמרכז. 12 חודשי אחריות על ההתקנה."/><meta property="og:url" content="https://netanellocks.co.il/dlatot-ve-tosafot.html"/><meta property="og:locale" content="he_IL"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&family=Montserrat:wght@700;900&display=swap" rel="stylesheet"/>
+<style>
+    :root {
+      --navy:  #0a1f3c;
+      --navy2: #142d52;
+      --gold:  #e8a020;
+      --gold2: #f5b93a;
+      --white: #ffffff;
+      --light: #f0f5fc;
+      --gray:  #64748b;
+      --text:  #1e293b;
+      --green: #25d366;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Heebo', sans-serif;
+      background: var(--light); color: var(--text);
+      direction: rtl; overflow-x: hidden;
+      padding-bottom: 70px; /* space for mobile bar */
+    }
+
+    /* ── STICKY TOP NAV ── */
+    .top-nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+      background: var(--navy);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 20px; height: 58px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.4);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; }
+    .nav-logo img { height: 38px; border-radius: 6px; }
+    .nav-logo span { color: var(--gold); font-weight: 900; font-size: 17px; }
+    .nav-logo span em { color: white; font-style: normal; }
+    .nav-btns { display: flex; gap: 8px; }
+    .nav-btns a {
+      padding: 8px 16px; border-radius: 8px;
+      font-weight: 700; font-size: 13px; text-decoration: none; transition: .2s;
+    }
+    .nb-call { background: var(--gold); color: var(--navy); }
+    .nb-wa   { background: var(--green); color: white; }
+    .nav-btns a:hover { filter: brightness(1.1); transform: translateY(-1px); }
+
+    /* ── HERO ── */
+    .hero {
+      margin-top: 58px;
+      position: relative; min-height: 600px;
+      display: flex; align-items: center;
+      overflow: hidden; background: var(--navy);
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('images/smart-techom.webp');
+      background-size: cover; background-position: center;
+      opacity: 0.18;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(10,31,60,0.97) 0%, rgba(20,45,82,0.88) 50%, rgba(10,31,60,0.7) 100%);
+    }
+    .hero-inner {
+      position: relative; z-index: 1;
+      width: 100%; padding: 64px 24px 56px; text-align: center; color: white;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(232,160,32,0.18); border: 1px solid rgba(232,160,32,0.4);
+      color: var(--gold2); padding: 7px 18px; border-radius: 999px;
+      font-size: 13px; font-weight: 700; margin-bottom: 20px;
+      animation: fadeUp .6s ease both;
+    }
+    .hero h1 {
+      font-size: clamp(26px,5vw,50px); font-weight: 900; line-height: 1.15;
+      margin-bottom: 14px; animation: fadeUp .6s .1s ease both;
+    }
+    .hero h1 em { color: var(--gold2); font-style: normal; }
+    .hero-sub {
+      font-size: clamp(14px,2vw,18px); line-height: 1.8;
+      max-width: 700px; margin: 0 auto 24px; opacity: .9;
+      animation: fadeUp .6s .2s ease both;
+    }
+
+    .hero-btns {
+      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+      animation: fadeUp .6s .4s ease both;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      text-decoration: none; padding: 15px 26px;
+      border-radius: 12px; font-weight: 800; font-size: 16px; transition: .2s;
+    }
+    .btn-call { background: var(--gold); color: var(--navy); box-shadow: 0 4px 20px rgba(232,160,32,0.4); }
+    .btn-wa   { background: var(--green); color: white; box-shadow: 0 4px 20px rgba(37,211,102,0.3); }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.07); }
+
+    /* ── SECTION COMMONS ── */
+    .sec-label {
+      text-align: center; font-size: 12px; font-weight: 700;
+      letter-spacing: 2px; color: var(--gold); text-transform: uppercase; margin-bottom: 8px;
+    }
+    .sec-title {
+      text-align: center; font-size: clamp(22px,3.5vw,34px);
+      font-weight: 900; color: var(--navy); margin-bottom: 36px;
+    }
+    .sec-white { background: white; padding: 60px 20px; }
+    .sec-light { background: var(--light); padding: 60px 20px; }
+    .sec-dark  { background: var(--navy); padding: 60px 20px; }
+    .sec-dark .sec-title { color: white; }
+    .sec-dark .sec-label { color: var(--gold2); }
+    .inner { max-width: 1080px; margin: 0 auto; }
+
+    /* ── SERVICES ── */
+    .srv-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 16px;
+    }
+    .srv-card {
+      background: var(--light); border: 1px solid #dde6f0;
+      border-radius: 18px; padding: 26px 20px; text-align: center; transition: .25s;
+    }
+    .srv-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(10,31,60,0.1); }
+    .srv-icon {
+      width: 54px; height: 54px; background: var(--navy); border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; margin: 0 auto 14px;
+    }
+    .srv-card h3 { font-size: 17px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .srv-card p  { font-size: 13px; color: var(--gray); line-height: 1.6; }
+
+    /* ── SMART LOCKS ── */
+    .smart-section { background: var(--navy2); padding: 70px 20px; }
+    .smart-section .sec-title { color: white; }
+    .smart-section .sec-label { color: var(--gold2); }
+    .smart-intro {
+      text-align: center; font-size: 16px; color: rgba(255,255,255,0.85);
+      line-height: 1.8; max-width: 780px; margin: 0 auto 36px;
+    }
+    .smart-features {
+      display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; margin-bottom: 40px;
+    }
+    .sf-item {
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px; padding: 18px 14px; text-align: center; transition: .2s;
+    }
+    .sf-item:hover { background: rgba(232,160,32,0.12); border-color: rgba(232,160,32,0.35); }
+    .sf-icon { font-size: 26px; margin-bottom: 8px; display: block; }
+    .sf-item span { font-size: 13px; font-weight: 700; color: white; }
+    .smart-gallery {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 32px;
+    }
+    .smart-gallery .sg-img { flex: 0 0 calc((100% - 42px) / 4); }
+    .sg-img {
+      border-radius: 14px; overflow: hidden; aspect-ratio: 3/4;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .sg-img img { width: 100%; height: 100%; object-fit: cover; transition: .3s; }
+    .sg-img:hover img { transform: scale(1.04); }
+    .shabbat-note {
+      background: rgba(232,160,32,0.1); border: 1px solid rgba(232,160,32,0.3);
+      border-radius: 14px; padding: 16px 22px; text-align: center;
+      color: var(--gold2); font-size: 14px; font-weight: 700;
+      max-width: 600px; margin: 0 auto 32px;
+    }
+    .smart-cta { text-align: center; }
+
+    /* ── AREAS ── */
+    .areas-grid {
+      display: grid; grid-template-columns: repeat(4,1fr); gap: 12px;
+    }
+    .area-card {
+      background: var(--light); border: 1px solid #dde6f0;
+      border-radius: 12px; padding: 16px; text-align: center;
+      font-weight: 700; font-size: 14px; color: var(--navy); transition: .2s;
+    }
+    .area-card:hover { background: var(--navy); color: white; }
+    .area-note {
+      text-align: center; font-size: 14px; color: var(--gray);
+      margin-top: 20px; line-height: 1.7;
+    }
+
+    /* ── ABOUT ── */
+    .about-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;
+    }
+    .about-imgs { display: flex; flex-direction: column; gap: 16px; }
+    .about-imgs img {
+      width: 100%; border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    }
+    .cert-img { border: 3px solid var(--gold) !important; }
+    .about-content { }
+    .about-content h2 { font-size: 28px; font-weight: 900; color: var(--navy); margin-bottom: 14px; }
+    .about-content p  { font-size: 16px; color: var(--gray); line-height: 1.85; margin-bottom: 16px; }
+    .about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .about-tag {
+      background: var(--light); border: 1px solid #dde6f0;
+      border-radius: 8px; padding: 8px 14px;
+      font-size: 13px; font-weight: 700; color: var(--navy);
+    }
+
+    /* ── REVIEWS ── */
+    .rev-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;
+    }
+    .rev-card {
+      background: white; border-radius: 20px;
+      padding: 26px 22px; border: 1px solid #dde6f0; position: relative;
+    }
+    .rev-card::before {
+      content: '"'; position: absolute; top: 12px; left: 18px;
+      font-size: 56px; line-height: 1; color: var(--gold);
+      font-family: Georgia, serif; opacity: .45;
+    }
+    .rev-stars { color: var(--gold); font-size: 16px; margin-bottom: 10px; }
+    .rev-text { font-size: 14px; line-height: 1.75; color: var(--gray); margin-bottom: 14px; }
+    .rev-name { font-weight: 800; font-size: 13px; color: var(--navy); }
+
+    /* ── FORM ── */
+    .form-wrap {
+      max-width: 580px; margin: 0 auto;
+      background: white; border-radius: 24px;
+      padding: 40px 36px; border: 1px solid #dde6f0;
+      box-shadow: 0 10px 40px rgba(10,31,60,0.08);
+    }
+    .form-intro { text-align: center; font-size: 15px; color: var(--gray); margin-bottom: 28px; line-height: 1.7; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-full { grid-column: 1 / -1; }
+    .form-row label { display: block; font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .form-row input, .form-row select, .form-row textarea {
+      width: 100%; padding: 12px 14px;
+      border: 1.5px solid #d1dce8; border-radius: 10px;
+      font-size: 15px; font-family: 'Heebo', sans-serif;
+      color: var(--text); background: var(--light);
+      outline: none; transition: border-color .2s; direction: rtl;
+    }
+    .form-row input:focus, .form-row select:focus, .form-row textarea:focus {
+      border-color: var(--gold); box-shadow: 0 0 0 3px rgba(232,160,32,0.12); background: white;
+    }
+    .form-row textarea { resize: vertical; min-height: 80px; }
+    .form-row select option { background: white; }
+    .btn-form-submit {
+      width: 100%; padding: 15px; background: var(--navy); color: white;
+      border: none; border-radius: 12px; font-size: 17px; font-weight: 900;
+      cursor: pointer; font-family: 'Heebo', sans-serif; transition: .2s; margin-top: 8px;
+    }
+    .btn-form-submit:hover { background: #163b63; transform: translateY(-2px); }
+
+    .form-check {
+      display: flex; align-items: center; gap: 10px;
+      background: rgba(232,160,32,0.07);
+      border: 1.5px solid rgba(232,160,32,0.3);
+      border-radius: 10px; padding: 12px 16px;
+      cursor: pointer; transition: .2s;
+      grid-column: 1 / -1;
+    }
+    .form-check:hover { background: rgba(232,160,32,0.12); }
+    .form-check input[type="checkbox"] {
+      width: 18px; height: 18px; flex-shrink: 0;
+      accent-color: var(--gold);
+      cursor: pointer;
+    }
+    .form-check label {
+      font-size: 14px; font-weight: 700; color: var(--navy);
+      cursor: pointer; margin: 0;
+    }
+    .form-check label span { color: var(--gold); }
+    .form-note { text-align: center; font-size: 12px; color: var(--gray); margin-top: 12px; }
+    .form-success { display: none; text-align: center; padding: 30px; font-size: 20px; font-weight: 800; color: #16a34a; line-height: 1.7; }
+
+    /* ── URGENT CTA ── */
+    .urgent-cta {
+      background: linear-gradient(135deg, var(--gold) 0%, #f0a010 100%);
+      padding: 60px 20px; text-align: center;
+    }
+    .urgent-cta h2 { font-size: clamp(24px,4vw,38px); font-weight: 900; color: var(--navy); margin-bottom: 10px; }
+    .urgent-cta p  { font-size: 17px; color: var(--navy); opacity: .8; margin-bottom: 26px; line-height: 1.7; }
+    .urgent-cta .btn-call { background: var(--navy); color: white; box-shadow: 0 6px 24px rgba(10,31,60,0.3); }
+    .urgent-cta .btn-wa   { background: #1aab53; color: white; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy); color: rgba(255,255,255,0.45);
+      text-align: center; padding: 24px 20px; font-size: 13px; line-height: 1.8;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+
+    /* ── MOBILE BOTTOM BAR ── */
+    .mobile-bar {
+      display: none;
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 999;
+      background: var(--navy); height: 64px;
+      align-items: center; justify-content: center; gap: 12px;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+    }
+    .mobile-bar a {
+      flex: 1; max-width: 180px; height: 44px;
+      display: flex; align-items: center; justify-content: center; gap: 7px;
+      text-decoration: none; border-radius: 10px;
+      font-weight: 800; font-size: 15px;
+    }
+    .mb-call { background: var(--gold); color: var(--navy); }
+    .mb-wa   { background: var(--green); color: white; }
+
+    /* ── ANIMATIONS ── */
+
+    .hero-trust-badges {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      justify-content: center; margin-bottom: 28px;
+      animation: fadeUp .6s .3s ease both;
+    }
+    .htb {
+      display: flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(232,160,32,0.35);
+      border-radius: 999px; padding: 8px 16px;
+      font-size: 13px; font-weight: 700; color: white;
+      backdrop-filter: blur(4px);
+    }
+    .htb-seal {
+      font-size: 16px;
+    }
+    @media (max-width: 480px) {
+      .areas-two-col { grid-template-columns: 1fr !important; gap: 20px !important; }
+    }
+    @media (max-width: 600px) {
+      .htb { font-size: 12px; padding: 7px 12px; }
+    }
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--navy2);
+      border-top: 1px solid rgba(232,160,32,0.2);
+      border-bottom: 1px solid rgba(232,160,32,0.2);
+      padding: 0;
+      overflow: hidden;
+    }
+    .trust-bar-inner {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .tb-item {
+      display: flex; align-items: center; gap: 8px;
+      padding: 14px 22px;
+      color: white; font-size: 14px; font-weight: 700;
+      border-left: 1px solid rgba(255,255,255,0.08);
+      white-space: nowrap;
+    }
+    .tb-item:last-child { border-left: none; }
+    .tb-icon {
+      width: 34px; height: 34px;
+      background: rgba(232,160,32,0.15);
+      border: 1px solid rgba(232,160,32,0.3);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px; flex-shrink: 0;
+    }
+    .tb-text { line-height: 1.2; }
+    .tb-text strong { display: block; font-size: 13px; color: var(--gold2); }
+    .tb-text span   { font-size: 11px; color: rgba(255,255,255,0.6); }
+
+    /* ── INLINE BADGES (between sections) ── */
+    .badges-strip {
+      background: white;
+      padding: 28px 20px;
+      border-bottom: 1px solid #e8edf5;
+    }
+    .badges-strip-inner {
+      display: flex; flex-wrap: wrap; gap: 12px;
+      justify-content: center; max-width: 900px; margin: 0 auto;
+    }
+    .badge-pill {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--light); border: 1.5px solid #dde6f0;
+      border-radius: 999px; padding: 10px 20px;
+      font-size: 14px; font-weight: 700; color: var(--navy);
+      transition: .2s;
+    }
+    .badge-pill:hover { background: var(--navy); color: white; border-color: var(--navy); }
+    .badge-pill .bp-icon { font-size: 18px; }
+
+    /* smart section badges */
+    .smart-badges {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      justify-content: center; margin-bottom: 32px;
+    }
+    .smart-badge {
+      display: flex; align-items: center; gap: 7px;
+      background: rgba(232,160,32,0.12);
+      border: 1px solid rgba(232,160,32,0.3);
+      border-radius: 999px; padding: 8px 18px;
+      font-size: 13px; font-weight: 700; color: var(--gold2);
+    }
+    @media (max-width: 600px) {
+      .tb-item { padding: 10px 14px; font-size: 12px; }
+      .badge-pill { font-size: 13px; padding: 8px 14px; }
+    }
+
+
+
+
+    /* ── HERO STATS ── */
+    .hero-stats {
+      display: flex; gap: 0; justify-content: center;
+      flex-wrap: wrap; margin-bottom: 32px;
+      animation: fadeUp .6s .35s ease both;
+    }
+    .hero-stat {
+      text-align: center; padding: 16px 32px;
+      border-left: 1px solid rgba(255,255,255,0.1);
+      position: relative;
+    }
+    .hero-stat:last-child { border-left: none; }
+    .hero-stat:first-child { border-left: none; }
+    .stat-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 36px; font-weight: 900;
+      color: var(--gold2); line-height: 1;
+      display: block;
+    }
+    .stat-label {
+      font-size: 12px; font-weight: 700;
+      color: rgba(255,255,255,0.6);
+      margin-top: 5px; display: block;
+      letter-spacing: 1px;
+    }
+
+    /* Counter animation */
+    .stat-num.counting { opacity: 1; }
+    /* ── SCROLL ANIMATIONS ── */
+    .reveal {
+      opacity: 0; transform: translateY(40px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+    .reveal.visible {
+      opacity: 1; transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+    .reveal-delay-4 { transition-delay: .4s; }
+    .reveal-delay-5 { transition-delay: .5s; }
+    .reveal-delay-6 { transition-delay: .6s; }
+
+
+    /* ── HERO SLIDER ── */
+    .hero-slider {
+      position: absolute; inset: 0; z-index: 0; overflow: hidden;
+    }
+    .slide {
+      position: absolute; inset: 0;
+      background-size: cover; background-position: center;
+      opacity: 0; transition: opacity 1.2s ease;
+    }
+    .slide.active { opacity: 1; }
+    .slide::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(10,31,60,0.92) 0%, rgba(20,45,82,0.82) 50%, rgba(10,31,60,0.75) 100%);
+    }
+
+    /* Slider dots */
+    .slider-dots {
+      position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%);
+      display: flex; gap: 8px; z-index: 3;
+    }
+    .slider-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: rgba(255,255,255,0.35); cursor: pointer;
+      transition: .3s; border: none;
+    }
+    .slider-dot.active { background: var(--gold); transform: scale(1.3); }
+    /* ── HERO PARTICLES ── */
+    .particles-wrap {
+      position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none;
+    }
+    .particle {
+      position: absolute; border-radius: 50%;
+      background: rgba(232,160,32,0.55);
+      animation: floatParticle linear infinite;
+    }
+    @keyframes floatParticle {
+      0%   { transform: translateY(100vh) scale(0); opacity: 0; }
+      10%  { opacity: 1; }
+      90%  { opacity: .6; }
+      100% { transform: translateY(-120px) scale(1); opacity: 0; }
+    }
+
+    /* ── PULSE CTA ── */
+    .btn-call-pulse {
+      animation: ctaPulse 2s ease-in-out infinite;
+    }
+    @keyframes ctaPulse {
+      0%,100% { box-shadow: 0 4px 20px rgba(232,160,32,0.4); transform: scale(1); }
+      50%      { box-shadow: 0 4px 36px rgba(232,160,32,0.75); transform: scale(1.04); }
+    }
+    /* ── SPLASH SCREEN ── */
+    /* Hide body until splash done */
+    body.splash-active > *:not(#splash) {
+      visibility: hidden;
+      opacity: 0;
+    }
+    body.splash-done > *:not(#splash) {
+      visibility: visible;
+      opacity: 1;
+      transition: opacity .5s ease;
+    }
+    #splash {
+      position: fixed; inset: 0; z-index: 9999;
+      background: var(--navy);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 24px;
+      transition: opacity .6s ease, visibility .6s ease;
+    }
+    #splash.hide {
+      opacity: 0; visibility: hidden;
+    }
+    .splash-logo-text {
+      color: var(--gold2); font-size: 22px; font-weight: 900;
+      letter-spacing: 2px; opacity: 0;
+      animation: splashText .4s .6s ease forwards;
+    }
+    .splash-logo-text span { color: white; }
+    .splash-sub {
+      color: rgba(255,255,255,0.5); font-size: 13px; font-weight: 600;
+      opacity: 0; animation: splashText .4s .9s ease forwards;
+    }
+
+    /* Lock SVG animation */
+    .lock-wrap {
+      position: relative; width: 100px; height: 110px;
+    }
+    .lock-body {
+      position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
+      width: 80px; height: 64px;
+      background: var(--gold);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 40px rgba(232,160,32,0.4);
+    }
+    .lock-keyhole {
+      width: 18px; height: 26px;
+      background: var(--navy); border-radius: 50% 50% 4px 4px;
+      position: relative;
+    }
+    .lock-keyhole::after {
+      content: ''; position: absolute;
+      bottom: 0; left: 50%; transform: translateX(-50%);
+      width: 6px; height: 12px;
+      background: var(--navy); border-radius: 0 0 3px 3px;
+    }
+    .lock-shackle {
+      position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 44px; height: 54px;
+      border: 10px solid var(--gold2);
+      border-bottom: none;
+      border-radius: 24px 24px 0 0;
+      transform-origin: bottom center;
+      animation: shackleOpen 0.5s 1.2s cubic-bezier(.4,0,.2,1) forwards;
+    }
+
+    @keyframes shackleOpen {
+      0%   { transform: translateX(-50%) rotate(0deg); }
+      40%  { transform: translateX(-50%) rotate(-35deg) translateY(-6px); }
+      100% { transform: translateX(-50%) rotate(-50deg) translateY(-10px); }
+    }
+    @keyframes splashText {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes lockGlow {
+      0%,100% { box-shadow: 0 0 30px rgba(232,160,32,0.3); }
+      50%      { box-shadow: 0 0 60px rgba(232,160,32,0.7); }
+    }
+    .lock-body { animation: lockGlow 1s 1.2s ease infinite; }
+
+    /* Progress bar */
+    .splash-progress {
+      width: 120px; height: 3px;
+      background: rgba(255,255,255,0.1); border-radius: 999px;
+      overflow: hidden;
+    }
+    .splash-progress-bar {
+      height: 100%; background: var(--gold);
+      border-radius: 999px;
+      animation: progressFill 2s ease forwards;
+    }
+    @keyframes progressFill {
+      from { width: 0%; }
+      to   { width: 100%; }
+    }
+
+    /* ── WHATSAPP BUBBLE ── */
+    .wa-bubble {
+      position: fixed; right: 20px; bottom: 90px; z-index: 998;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: #25d366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+      cursor: pointer; text-decoration: none;
+      animation: waBubblePulse 2.5s ease-in-out infinite;
+      transition: transform .2s;
+    }
+    .wa-bubble:hover { transform: scale(1.1); }
+    .wa-bubble svg { width: 30px; height: 30px; }
+    @keyframes waBubblePulse {
+      0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); }
+      50%      { box-shadow: 0 4px 32px rgba(37,211,102,0.85), 0 0 0 8px rgba(37,211,102,0.15); }
+    }
+
+    /* ── PHONE NUMBER ANIMATION ── */
+    .phone-animate {
+      display: inline-block;
+      animation: phoneAttract 4s ease-in-out infinite;
+    }
+    @keyframes phoneAttract {
+      0%,80%,100% { transform: scale(1); color: inherit; }
+      85%          { transform: scale(1.18); color: #f5b93a; }
+      90%          { transform: scale(1.12); color: #f5b93a; }
+      95%          { transform: scale(1.18); color: #f5b93a; }
+    }
+
+    @media (min-width: 601px) {
+      .wa-bubble { bottom: 30px; }
+    }
+    /* ── ACCESSIBILITY ── */
+    #accessibility-btn {
+      position: fixed; left: 16px; bottom: 90px; z-index: 1000;
+      width: 52px; height: 52px; border-radius: 50%;
+      background: var(--navy); color: white;
+      border: 2px solid var(--gold); cursor: pointer;
+      font-size: 22px; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+      transition: .2s;
+    }
+    #accessibility-btn:hover { background: var(--gold); color: var(--navy); transform: scale(1.08); }
+    #accessibility-panel {
+      position: fixed; left: 16px; bottom: 160px; z-index: 1000;
+      background: white; border-radius: 16px; padding: 20px 16px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      border: 1px solid #dde6f0; width: 220px;
+      display: none; flex-direction: column; gap: 10px;
+    }
+    #accessibility-panel.open { display: flex; }
+    #accessibility-panel h4 {
+      font-size: 14px; font-weight: 900; color: var(--navy);
+      margin-bottom: 4px; text-align: center;
+    }
+    .acc-btn {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--light); border: 1px solid #dde6f0;
+      border-radius: 8px; padding: 9px 12px;
+      font-size: 13px; font-weight: 700; color: var(--navy);
+      cursor: pointer; transition: .15s; font-family: 'Heebo', sans-serif;
+      width: 100%; text-align: right;
+    }
+    .acc-btn:hover { background: var(--navy); color: white; }
+    .acc-btn.active { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+
+    /* Accessibility modes */
+    body.acc-large-text { font-size: 120% !important; }
+    body.acc-large-text p, body.acc-large-text span,
+    body.acc-large-text div, body.acc-large-text label { font-size: 1.15em !important; }
+    body.acc-high-contrast { filter: contrast(1.6) brightness(1.05); }
+    body.acc-high-contrast #accessibility-btn,
+    body.acc-high-contrast #accessibility-panel { filter: none !important; }
+    body.acc-highlight-links a { outline: 3px solid orange !important; text-decoration: underline !important; }
+    body.acc-no-anim * { animation: none !important; transition: none !important; }
+
+    /* Privacy bar */
+    .privacy-bar {
+      background: #f8fafc; border-top: 1px solid #e2e8f0;
+      padding: 14px 20px; text-align: center;
+      font-size: 12px; color: #64748b; line-height: 1.7;
+    }
+    .privacy-bar a { color: var(--navy); text-decoration: underline; }
+
+    /* Cookie notice */
+    #cookie-notice {
+      position: fixed; bottom: 74px; left: 0; right: 0; z-index: 998;
+      background: var(--navy); color: white;
+      padding: 14px 20px; text-align: center;
+      font-size: 13px; line-height: 1.6;
+      display: none; align-items: center; justify-content: center;
+      gap: 16px; flex-wrap: wrap;
+    }
+    #cookie-notice.hidden { display: none; }
+    #cookie-accept {
+      background: var(--gold); color: var(--navy);
+      border: none; border-radius: 8px; padding: 7px 18px;
+      font-weight: 800; font-size: 13px; cursor: pointer;
+      font-family: 'Heebo', sans-serif; white-space: nowrap;
+    }
+
+    /* Desktop improvements */
+    @media (min-width: 1100px) {
+      .hero-inner { padding: 80px 40px 70px; }
+      .sec-white, .sec-light, .sec-dark, .smart-section { padding: 70px 40px; }
+      .inner { max-width: 1200px; }
+    }
+
+    /* Skip to content link (keyboard nav) */
+    .skip-link {
+      position: absolute; top: -999px; left: 0;
+      background: var(--gold); color: var(--navy);
+      padding: 10px 20px; font-weight: 800; font-size: 14px;
+      z-index: 9999; text-decoration: none;
+    }
+    .skip-link:focus { top: 0; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .areas-two-col { grid-template-columns: 1fr !important; }
+    }
+    @media (max-width: 900px) {
+      .srv-grid { grid-template-columns: repeat(2,1fr); }
+      .smart-features { grid-template-columns: repeat(2,1fr); }
+      .smart-gallery .sg-img { flex-basis: calc((100% - 14px) / 2); }
+      .areas-grid { grid-template-columns: repeat(2,1fr); }
+      .about-grid { grid-template-columns: 1fr; }
+      .rev-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .srv-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-bar { display: flex; }
+      .wa-bubble { display: none; }
+      .form-wrap { padding: 28px 18px; }
+      .top-nav .nav-btns { display: none; }
+    }
+  </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "דלתות פנים, בריחים ותיבות דואר", "serviceType": "דלתות פנים, בריחים ותיבות דואר", "url": "https://netanellocks.co.il/dlatot-ve-tosafot.html", "description": "מנעולים לדלתות פנים ולחדרי שירותים, בריחים ומנעולי עזר ומנעולים לתיבות דואר – בשרון ובמרכז. 12 חודשי אחריות על ההתקנה.", "provider": {"@type": "Locksmith", "name": "נתנאל המנעולן", "telephone": "+972-54-835-9774", "url": "https://netanellocks.co.il/"}, "areaServed": [{"@type": "City", "name": "כפר סבא"}, {"@type": "City", "name": "רעננה"}, {"@type": "City", "name": "הוד השרון"}, {"@type": "City", "name": "הרצליה"}, {"@type": "City", "name": "צור יגאל"}, {"@type": "City", "name": "נווה ימין"}, {"@type": "City", "name": "מתן"}, {"@type": "City", "name": "תל מונד"}, {"@type": "City", "name": "רמת השרון"}, {"@type": "City", "name": "פתח תקווה"}, {"@type": "City", "name": "נתניה"}, {"@type": "City", "name": "כפר יונה"}, {"@type": "City", "name": "חדרה"}, {"@type": "City", "name": "רמת גן"}, {"@type": "City", "name": "בני ברק"}, {"@type": "City", "name": "גבעתיים"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "איך נקבע המחיר?", "acceptedAnswer": {"@type": "Answer", "text": "המחיר נקבע מראש – לפי סוג העבודה, הפרטים שאתם נותנים לי בטלפון ותמונה בוואטסאפ. אם במקום מתגלה משהו שמשנה את המחיר, אעדכן אתכם לפני שמתחילים."}}, {"@type": "Question", "name": "יש אחריות?", "acceptedAnswer": {"@type": "Answer", "text": "12 חודשי אחריות על ההתקנה."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "נתנאל המנעולן", "item": "https://netanellocks.co.il/"}, {"@type": "ListItem", "position": 2, "name": "דלתות פנים, בריחים ותיבות דואר", "item": "https://netanellocks.co.il/dlatot-ve-tosafot.html"}]}</script>
+<!-- Google tag (gtag.js) + מעקב לחיצות טלפון ווואטסאפ – נתנאל המנעולן -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18236884391"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18236884391');
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) {
+      gtag('event', 'conversion', {'send_to': 'AW-18236884391/hcCgCLSV7b0dEKeLg_hD'});
+    } else if (/wa\.me|whatsapp/i.test(href)) {
+      gtag('event', 'conversion', {'send_to': 'AW-18236884391/ZCGVCLeV7b0dEKeLg_hD'});
+    }
+  }, true);
+</script>
+</head>
+<body>
+<!-- ACCESSIBILITY BUTTON -->
+<button id="accessibility-btn" onclick="toggleAccPanel()" aria-label="תפריט נגישות" title="נגישות">♿</button>
+<div id="accessibility-panel" role="dialog" aria-label="אפשרויות נגישות">
+  <h4>♿ נגישות</h4>
+  <button class="acc-btn" id="btn-large" onclick="toggleAcc('acc-large-text','btn-large')">🔤 הגדל טקסט</button>
+  <button class="acc-btn" id="btn-contrast" onclick="toggleAcc('acc-high-contrast','btn-contrast')">🌓 ניגודיות גבוהה</button>
+  <button class="acc-btn" id="btn-links" onclick="toggleAcc('acc-highlight-links','btn-links')">🔗 הדגש קישורים</button>
+  <button class="acc-btn" id="btn-anim" onclick="toggleAcc('acc-no-anim','btn-anim')">⏸ עצור אנימציות</button>
+  <button class="acc-btn" onclick="resetAcc()">🔄 אפס הכל</button>
+</div>
+<nav class="top-nav">
+  <div class="nav-logo">
+    <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px;flex-shrink:0;">
+      <rect x="14" y="6" width="24" height="24" rx="12" fill="none" stroke="#e8a020" stroke-width="5"/>
+      <rect x="14" y="18" width="24" height="10" fill="#0a1f3c"/>
+      <rect x="6" y="26" width="40" height="22" rx="5" fill="#e8a020"/>
+      <circle cx="26" cy="35" r="5" fill="#0a1f3c"/>
+      <rect x="23.5" y="38" width="5" height="6" rx="1" fill="#0a1f3c"/>
+    </svg>
+    <div style="font-family:Montserrat,sans-serif;font-weight:900;font-size:16px;letter-spacing:1px;color:white;">NETANEL <span style="color:#e8a020;">LOCKS</span></div>
+  </div>
+  </div>
+  <div class="nav-btns">
+    <a class="nb-call btn-call-pulse" href="tel:0548359774"><span class="phone-animate">📞 054-835-9774</span></a>
+    <a class="nb-wa" href="https://wa.me/972548359774?text=היי%20נתנאל%2C%20אני%20צריך%20מנעולן." target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> וואטסאפ</a>
+  </div>
+</nav>
+<main style="max-width:820px;margin:0 auto;padding:90px 20px 40px;">
+<p style="font-size:14px;"><a href="index.html" style="color:var(--gray);">דף הבית</a> › דלתות פנים, בריחים ותיבות דואר</p>
+<h1 style="font-size:32px;line-height:1.2;color:var(--navy);margin:12px 0;">דלתות פנים, בריחים ותיבות דואר</h1>
+<p style="font-size:18px;line-height:1.9;">אני מתקין מנעולים גם מעבר לדלת הכניסה.</p>
+<a href="https://wa.me/972548359774?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%AA%D7%A0%D7%90%D7%9C%2C%20%D7%90%D7%A0%D7%99%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%20%D7%9C%D7%93%D7%9C%D7%AA%20%D7%A4%D7%A0%D7%99%D7%9D%20/%20%D7%91%D7%A8%D7%99%D7%97%20/%20%D7%AA%D7%99%D7%91%D7%AA%20%D7%93%D7%95%D7%90%D7%A8" target="_blank" style="display:inline-block;margin:18px 0;background:var(--green);color:#fff;padding:14px 26px;border-radius:30px;font-weight:900;text-decoration:none;font-size:17px;">💬 לפנייה בוואטסאפ</a>
+<a href="tel:0548359774" style="display:inline-block;margin:18px 8px;background:var(--gold);color:var(--navy);padding:14px 26px;border-radius:30px;font-weight:900;text-decoration:none;font-size:17px;">📞 054-835-9774</a>
+
+<h2 style="font-size:22px;color:var(--navy);margin:30px 0 10px;">מה אני עושה</h2><div style="font-size:17px;line-height:1.9;"><ul><li>מנעולים לדלתות פנים ולחדרי שירותים</li><li>בריחים ומנעולי עזר נוספים לדלת</li><li>מנעולים לתיבות דואר</li></ul></div><h2 style="font-size:22px;color:var(--navy);margin:30px 0 10px;">ננעלה דלת פנים?</h2><div style="font-size:17px;line-height:1.9;"><p>את זה אני פותח – הפרטים בעמוד <a href="porzat-dlatot.html">פריצת דלתות</a>.</p></div>
+<h2 style="font-size:22px;color:var(--navy);margin:30px 0 10px;">שאלות נפוצות</h2>
+<details style="background:#fff;border-radius:12px;padding:16px 20px;margin-bottom:12px;box-shadow:0 2px 10px rgba(0,0,0,.06);"><summary style="font-weight:700;cursor:pointer;font-size:17px;">איך נקבע המחיר?</summary><p style="margin-top:10px;line-height:1.7;">המחיר נקבע מראש – לפי סוג העבודה, הפרטים שאתם נותנים לי בטלפון ותמונה בוואטסאפ. אם במקום מתגלה משהו שמשנה את המחיר, אעדכן אתכם לפני שמתחילים.</p></details>
+<details style="background:#fff;border-radius:12px;padding:16px 20px;margin-bottom:12px;box-shadow:0 2px 10px rgba(0,0,0,.06);"><summary style="font-weight:700;cursor:pointer;font-size:17px;">יש אחריות?</summary><p style="margin-top:10px;line-height:1.7;">12 חודשי אחריות על ההתקנה.</p></details>
+
+<h2 style="font-size:22px;color:var(--navy);margin:30px 0 10px;">אזורי שירות</h2>
+<p style="font-size:17px;line-height:1.9;"><b>זמין לחירום:</b> כפר סבא, רעננה, הוד השרון, הרצליה, צור יגאל, נווה ימין, מתן ותל מונד.</p><p style="font-size:17px;line-height:1.9;"><b>בתיאום מראש:</b> רמת השרון, פתח תקווה, נתניה, כפר יונה, חדרה, רמת גן, בני ברק וגבעתיים.</p><p style="font-size:17px;line-height:1.9;margin-top:10px;">עסק שומר שבת – שירות 24/6 · מנעולן מוסמך</p>
+<h2 style="font-size:22px;color:var(--navy);margin:30px 0 10px;">שירותים נוספים</h2>
+<div><a href="porzat-dlatot.html" style="display:inline-block;margin:4px;padding:8px 14px;border-radius:20px;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.08);">🔑 פריצת דלתות</a><a href="tsilindrim.html" style="display:inline-block;margin:4px;padding:8px 14px;border-radius:20px;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.08);">🛠️ צילינדרים ופרזול</a><a href="manulim-hachamim.html" style="display:inline-block;margin:4px;padding:8px 14px;border-radius:20px;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.08);">📱 מנעולים חכמים</a><a href="manulei-shabbat.html" style="display:inline-block;margin:4px;padding:8px 14px;border-radius:20px;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.08);">🕯️ מנעולי שבת</a><a href="manul-kasefet.html" style="display:inline-block;margin:4px;padding:8px 14px;border-radius:20px;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.08);">🔐 מנעול כספת לדלת</a></div>
+</main>
+<!-- COOKIE NOTICE -->
+<div id="cookie-notice" role="alert">
+  <span>🍪 האתר משתמש בעוגיות של Google למדידת פניות מפרסום. הפרטים שתמסור ישמשו ליצירת קשר בלבד.</span>
+  <button id="cookie-accept" onclick="acceptCookie()">הבנתי ✓</button>
+</div>
+<footer>
+  <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:50px;height:50px;display:block;margin:0 auto 10px;">
+  <rect x="14" y="6" width="24" height="24" rx="12" fill="none" stroke="#e8a020" stroke-width="5"/>
+  <rect x="14" y="18" width="24" height="10" fill="#0a1f3c"/>
+  <rect x="6" y="26" width="40" height="22" rx="5" fill="#e8a020"/>
+  <circle cx="26" cy="35" r="5" fill="#0a1f3c"/>
+  <rect x="23.5" y="38" width="5" height="6" rx="1" fill="#0a1f3c"/>
+</svg>
+<div style="font-family:Montserrat,sans-serif;font-size:17px;font-weight:900;color:white;letter-spacing:2px;margin-bottom:14px;text-align:center;">NETANEL <span style="color:#e8a020;">LOCKS</span></div>
+  <div style="font-size:16px;font-weight:900;color:white;margin-bottom:8px;">נתנאל המנעולן</div>
+  <a href="tel:0548359774">054-835-9774</a> &nbsp;|&nbsp;
+  <a href="https://wa.me/972548359774" target="_blank">וואטסאפ</a> &nbsp;|&nbsp;
+  <a href="mailto:Netanellocks@gmail.com">Netanellocks@gmail.com</a><br>
+  <span style="font-size:11px;margin-top:8px;display:block;">© 2026 כל הזכויות שמורות | שירות מקצועי, מהיר ואמין</span>
+</footer>
+
+<!-- MOBILE BOTTOM BAR -->
+<div class="mobile-bar">
+  <a class="mb-call btn-call-pulse" href="tel:0548359774">📞 התקשר</a>
+  <a class="mb-wa" href="https://wa.me/972548359774?text=היי%20נתנאל%2C%20אני%20צריך%20מנעולן." target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> וואטסאפ</a>
+</div>
+
+<script>
+  function toggleAccPanel() {
+    const p = document.getElementById('accessibility-panel');
+    p.classList.toggle('open');
+  }
+  function toggleAcc(cls, btnId) {
+    document.body.classList.toggle(cls);
+    document.getElementById(btnId).classList.toggle('active');
+  }
+  function resetAcc() {
+    ['acc-large-text','acc-high-contrast','acc-highlight-links','acc-no-anim'].forEach(c => {
+      document.body.classList.remove(c);
+    });
+    ['btn-large','btn-contrast','btn-links','btn-anim'].forEach(b => {
+      const el = document.getElementById(b);
+      if (el) el.classList.remove('active');
+    });
+    document.getElementById('accessibility-panel').classList.remove('open');
+  }
+  function acceptCookie() {
+    var notice = document.getElementById('cookie-notice');
+    if (notice) {
+      notice.style.cssText += '; display: none !important;';
+      notice.classList.add('hidden');
+    }
+    try { localStorage.setItem('cookie-accepted','1'); } catch(e) {}
+  }
+  // Show cookie notice
+  setTimeout(function() {
+    try {
+      if (localStorage.getItem('cookie-accepted') !== '1') {
+        var n = document.getElementById('cookie-notice');
+        if (n) { n.style.display = 'flex'; n.style.alignItems = 'center'; }
+      }
+    } catch(e) {
+      var n = document.getElementById('cookie-notice').style.display = 'flex';
+    }
+  }, 3000);
+
+
+
+  // Close accessibility panel on outside click
+
+  document.addEventListener('click', function(e) {
+    const panel = document.getElementById('accessibility-panel');
+    const btn = document.getElementById('accessibility-btn');
+    if (!panel.contains(e.target) && e.target !== btn) panel.classList.remove('open');
+  });
+</script>
+</body>
+</html>
