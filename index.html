@@ -36,7 +36,6 @@
       font-family: 'Heebo', sans-serif;
       background: var(--light); color: var(--text);
       direction: rtl; overflow-x: hidden;
-      padding-bottom: 70px; /* space for mobile bar */
     }
 
     /* ── STICKY TOP NAV ── */
@@ -198,11 +197,11 @@
 
     /* ── ABOUT ── */
     .about-grid {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
     }
-    .about-imgs { display: flex; flex-direction: column; gap: 16px; }
+    .about-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .about-imgs img {
-      width: 100%; border-radius: 16px;
+      width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 16px;
       box-shadow: 0 8px 30px rgba(0,0,0,0.12);
     }
     .cert-img { border: 3px solid var(--gold) !important; }
@@ -748,6 +747,7 @@
     @media (max-width: 600px) {
       .srv-grid { grid-template-columns: 1fr 1fr; }
       .mobile-bar { display: flex; }
+      body { padding-bottom: 70px; }
       .wa-bubble { display: none; }
       .form-wrap { padding: 28px 18px; }
       .top-nav .nav-btns { display: none; }
