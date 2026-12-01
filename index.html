@@ -774,6 +774,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'AW-18236884391');
+  gtag('config', 'G-B4R1P4HWGD');
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
@@ -784,6 +785,15 @@
     } else if (/wa\.me|whatsapp/i.test(href)) {
       gtag('event', 'conversion', {'send_to': 'AW-18236884391/ZCGVCLeV7b0dEKeLg_hD'});
     }
+  }, true);
+
+  // Google Analytics: ספירת לחיצות על טלפון ווואטסאפ (נפרד ממעקב ההמרות של Google Ads)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var method = href.indexOf('tel:') === 0 ? 'phone' : (/wa\.me|whatsapp/i.test(href) ? 'whatsapp' : '');
+    if (method) gtag('event', 'contact_click', {'method': method, 'send_to': 'G-B4R1P4HWGD'});
   }, true);
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Locksmith", "@id": "https://netanellocks.co.il/#business", "name": "נתנאל המנעולן", "alternateName": ["NETANEL LOCKS", "NetanelLocks"], "url": "https://netanellocks.co.il/", "logo": "https://netanellocks.co.il/images/logo.png", "image": "https://netanellocks.co.il/images/logo.png", "telephone": "+972-54-835-9774", "email": "Netanellocks@gmail.com", "founder": {"@type": "Person", "name": "נתנאל יעקובוב"}, "slogan": "שירותי מנעולנות ומנעולים חכמים", "description": "מנעולן מוסמך בשרון ובמרכז: פריצת דלתות, צילינדרים ופרזול, מנעולים חכמים, מנעולי שבת ומנעולי כספת לדלת. עסק שומר שבת, שירות 24/6.", "areaServed": [{"@type": "City", "name": "כפר סבא"}, {"@type": "City", "name": "רעננה"}, {"@type": "City", "name": "הוד השרון"}, {"@type": "City", "name": "הרצליה"}, {"@type": "City", "name": "צור יגאל"}, {"@type": "City", "name": "נווה ימין"}, {"@type": "City", "name": "מתן"}, {"@type": "City", "name": "תל מונד"}, {"@type": "City", "name": "רמת השרון"}, {"@type": "City", "name": "פתח תקווה"}, {"@type": "City", "name": "נתניה"}, {"@type": "City", "name": "כפר יונה"}, {"@type": "City", "name": "חדרה"}, {"@type": "City", "name": "רמת גן"}, {"@type": "City", "name": "בני ברק"}, {"@type": "City", "name": "גבעתיים"}], "address": {"@type": "PostalAddress", "addressRegion": "השרון", "addressCountry": "IL"}, "sameAs": ["https://www.google.com/search?kgmid=/g/11zz4q5200", "https://www.google.com/maps?cid=10059745431967995255", "https://easy.co.il/page/10140341", "https://www.instagram.com/netanellocks/", "https://www.tiktok.com/@netanellocks"], "knowsAbout": ["מנעולים חכמים", "מנעולי שבת", "פריצת דלתות", "צילינדרים", "מנעולי כספת לדלת"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "שירותי מנעולנות", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "פריצת דלתות", "url": "https://netanellocks.co.il/porzat-dlatot.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "התקנה והחלפה של צילינדרים", "url": "https://netanellocks.co.il/tsilindrim.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מגן צילינדר"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "תיקון מנגנוני נעילה"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "החלפת פרזול וידיות"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מחזיר שמן"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "התקנת מנעולים חכמים", "url": "https://netanellocks.co.il/manulim-hachamim.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מנעולי שבת מכניים", "url": "https://netanellocks.co.il/manulei-shabbat.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מנעולים חכמים עם מצב שבת", "url": "https://netanellocks.co.il/manulei-shabbat.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מנעולי כספת לדלת", "url": "https://netanellocks.co.il/manul-kasefet.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מנעולים לדלתות פנים ושירותים", "url": "https://netanellocks.co.il/dlatot-ve-tosafot.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "בריחים ומנעולי עזר"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "מנעולים לתיבות דואר"}}]}, "hasMap": "https://www.google.com/maps?cid=10059745431967995255", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "00:00", "closes": "23:59"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "00:00", "closes": "12:00"}]}</script>
@@ -1223,7 +1233,7 @@
 <!-- FOOTER -->
 <!-- COOKIE NOTICE -->
 <div id="cookie-notice" role="alert">
-  <span>🍪 האתר משתמש בעוגיות של Google למדידת פניות מפרסום. הפרטים שתמסור ישמשו ליצירת קשר בלבד.</span>
+  <span>🍪 האתר משתמש בעוגיות של Google לסטטיסטיקת ביקורים ולמדידת פניות מפרסום. הפרטים שתמסור ישמשו ליצירת קשר בלבד.</span>
   <button id="cookie-accept" onclick="acceptCookie()">הבנתי ✓</button>
 </div>
 
@@ -1232,6 +1242,7 @@
   <strong>מדיניות פרטיות | נתנאל המנעולן</strong><br>
   הפרטים שתמסור בטופס זה (שם, טלפון, עיר) ישמשו אך ורק ליצירת קשר חוזרת מנתנאל המנעולן.
   המידע לא יועבר לצד שלישי כלשהו ולא יישמר במסד נתונים.
+  האתר משתמש בכלי המדידה של Google (Google Analytics ו-Google Ads) כדי לדעת כמה אנשים מבקרים באתר, מאיפה הגיעו ואילו כפתורי יצירת קשר נלחצו. המידע נאסף כסטטיסטיקה ואינו כולל את הפרטים שתמסור בטופס.
   השימוש באתר מהווה הסכמה לתנאים אלו. לפניות: <a href="mailto:Netanellocks@gmail.com">Netanellocks@gmail.com</a>
   | בהתאם לחוק הגנת הפרטיות, התשמ"א-1981 ותיקון מס' 13.
 </section>

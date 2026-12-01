@@ -765,6 +765,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'AW-18236884391');
+  gtag('config', 'G-B4R1P4HWGD');
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
@@ -775,6 +776,15 @@
     } else if (/wa\.me|whatsapp/i.test(href)) {
       gtag('event', 'conversion', {'send_to': 'AW-18236884391/ZCGVCLeV7b0dEKeLg_hD'});
     }
+  }, true);
+
+  // Google Analytics: ספירת לחיצות על טלפון ווואטסאפ (נפרד ממעקב ההמרות של Google Ads)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var method = href.indexOf('tel:') === 0 ? 'phone' : (/wa\.me|whatsapp/i.test(href) ? 'whatsapp' : '');
+    if (method) gtag('event', 'contact_click', {'method': method, 'send_to': 'G-B4R1P4HWGD'});
   }, true);
 </script>
 </head>
@@ -835,7 +845,7 @@
 </main>
 <!-- COOKIE NOTICE -->
 <div id="cookie-notice" role="alert">
-  <span>🍪 האתר משתמש בעוגיות של Google למדידת פניות מפרסום. הפרטים שתמסור ישמשו ליצירת קשר בלבד.</span>
+  <span>🍪 האתר משתמש בעוגיות של Google לסטטיסטיקת ביקורים ולמדידת פניות מפרסום. הפרטים שתמסור ישמשו ליצירת קשר בלבד.</span>
   <button id="cookie-accept" onclick="acceptCookie()">הבנתי ✓</button>
 </div>
 <footer>
