@@ -1189,6 +1189,10 @@
             <label for="f-smart"><svg class="ic" aria-hidden="true"><use href="#i-smartphone"/></svg> מעוניין בהצעת מחיר למנעול חכם <span>(ללא מפתח, שליטה מהטלפון)</span></label>
           </div>
         </div>
+        <div style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+          <label for="f-website">אתר</label>
+          <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off"/>
+        </div>
         <div class="form-check form-full" style="background:rgba(10,31,60,0.04);border-color:#dde6f0;">
           <input type="checkbox" id="f-privacy" required/>
           <label for="f-privacy">קראתי ואני מסכים/ה ל<a href="#privacy-policy" style="color:var(--navy);text-decoration:underline;">מדיניות הפרטיות</a> ולשימוש בפרטיי ליצירת קשר בלבד</label>
@@ -1240,8 +1244,9 @@
 <!-- PRIVACY POLICY -->
 <section class="privacy-bar" id="privacy-policy">
   <strong>מדיניות פרטיות | נתנאל המנעולן</strong><br>
-  הפרטים שתמסור בטופס זה (שם, טלפון, עיר) ישמשו אך ורק ליצירת קשר חוזרת מנתנאל המנעולן.
-  המידע לא יועבר לצד שלישי כלשהו ולא יישמר במסד נתונים.
+  הפרטים שתמסור בטופס זה (שם, טלפון, עיר ופרטי הפנייה) ישמשו אך ורק ליצירת קשר חוזרת מנתנאל המנעולן.
+  הפרטים נשמרים ברשימת פניות פרטית של העסק בשירות Google Sheets של גוגל, ולא יימכרו או יועברו לאף גורם אחר. אפשר לבקש את מחיקתם בכל עת במייל.
+  בנוסף נרשמים, בלי פרטים מזהים, מועד הלחיצה על כפתורי הטלפון והוואטסאפ, העמוד שבו נלחצו ומאיפה הגעת לאתר.
   האתר משתמש בכלי המדידה של גוגל, Google Analytics וגם Google Ads, כדי לדעת כמה אנשים מבקרים באתר, מאיפה הגיעו ואילו כפתורי יצירת קשר נלחצו. המידע נאסף כסטטיסטיקה ואינו כולל את הפרטים שתמסור בטופס.
   השימוש באתר מהווה הסכמה לתנאים אלו. לפניות: <a href="mailto:Netanellocks@gmail.com">Netanellocks@gmail.com</a>
   | בהתאם לחוק הגנת הפרטיות, התשמ"א-1981 ותיקון מס' 13.
@@ -1296,6 +1301,11 @@
       `\n--------------------\n` +
       `יש לחזור ללקוח בהקדם!`
     );
+
+    // שמירת הפנייה בגיליון הלידים + מייל לנתנאל (גם אם הלקוח לא ישלח בוואטסאפ)
+    const website = (document.getElementById('f-website') || {}).value || '';
+    if (window.nlSendLead) window.nlSendLead({ name, phone, city, type, timing, msg, smart, website });
+    if (window.nlSkipNextWhatsapp) window.nlSkipNextWhatsapp();
 
     window.open(`https://wa.me/972548359774?text=${toNetanel}`, '_blank');
 
@@ -1433,5 +1443,6 @@
     if (!panel.contains(e.target) && e.target !== btn) panel.classList.remove('open');
   });
 </script>
+<script src="/js/leads.js" defer></script>
 </body>
 </html>
