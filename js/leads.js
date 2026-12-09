@@ -2,6 +2,53 @@
 (function () {
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbzEZ5S1THaKFMTBhwY-7cHm2iGNQHgS_2xCRGOuMFuyEK2L9mHliDxLC-KAiE1kUEgvEQ/exec';
 
+  // שמות העמודים בעברית (במקום הכתובת)
+  var PAGE_NAMES = {
+    '/': 'דף הבית',
+    '/index.html': 'דף הבית',
+    '/porzat-dlatot': 'פריצת דלתות',
+    '/tsilindrim': 'צילינדרים',
+    '/manulim-hachamim': 'מנעולים חכמים',
+    '/manulei-shabbat': 'מנעולי שבת',
+    '/manul-kasefet': 'מנעול כספת',
+    '/dlatot-ve-tosafot': 'דלתות ותוספות'
+  };
+
+  function pageName() {
+    var p = location.pathname || '/';
+    return PAGE_NAMES[p] || PAGE_NAMES[p.replace(/\.html$/, '').replace(/\/$/, '')] || p;
+  }
+
+  function clean(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }
+
+  // איזה כפתור נלחץ – שם קצר וברור
+  function buttonLabel(el) {
+    try {
+      if (!el || !el.closest) return '';
+      var c;
+      if (el.closest('.wa-bubble')) return 'בועת וואטסאפ צפה';
+      if (el.closest('.nb-call, .nb-wa')) return 'סרגל עליון';
+      if (el.closest('.mb-call, .mb-wa')) return 'סרגל תחתון (נייד)';
+      if ((c = el.closest('.area-card'))) return 'כרטיס אזור: ' + clean(c.textContent);
+      if (el.closest('.shabbat-note')) return 'הערת שבת';
+      if (el.closest('footer')) return 'תחתית העמוד';
+      var a = el.closest('a, button, [onclick]') || el;
+      var text = clean(a.textContent) || clean(a.getAttribute('aria-label'));
+      var where = '';
+      if (el.closest('.hero-btns')) {
+        where = 'ראש העמוד';
+      } else {
+        var sec = el.closest('section');
+        var h = sec && sec.querySelector('h1, h2, h3');
+        if (h) where = clean(h.textContent).slice(0, 40);
+        else if (el.closest('main')) where = 'גוף העמוד';
+      }
+      return (text + (where ? ' | ' + where : '')).slice(0, 120);
+    } catch (e) {
+      return '';
+    }
+  }
+
   function labelFor(host) {
     host = (host || '').replace(/^www\./, '');
     if (/(^|\.)google\./.test(host)) return 'גוגל';
@@ -44,7 +91,7 @@
 
   function send(payload) {
     if (!ENDPOINT || ENDPOINT.indexOf('https://') !== 0) return;
-    payload.page = location.pathname;
+    payload.page = pageName();
     payload.source = SOURCE;
     var body = JSON.stringify(payload);
     try {
@@ -65,24 +112,29 @@
   var skipNextWhatsapp = false;
   window.nlSkipNextWhatsapp = function () { skipNextWhatsapp = true; };
 
-  function logClick(type) { send({ kind: 'click', type: type }); }
+  function logClick(type, el) { send({ kind: 'click', type: type, button: buttonLabel(el) }); }
+
+  // הלחיצה האחרונה – כדי לדעת איזה כפתור פתח וואטסאפ דרך window.open
+  var lastClickEl = null, lastClickTime = 0;
 
   // קישורי טלפון ווואטסאפ רגילים
   document.addEventListener('click', function (e) {
+    lastClickEl = e.target;
+    lastClickTime = Date.now();
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = a.getAttribute('href') || '';
-    if (href.indexOf('tel:') === 0) logClick('phone');
-    else if (/wa\.me|whatsapp/i.test(href)) logClick('whatsapp');
+    if (href.indexOf('tel:') === 0) logClick('phone', a);
+    else if (/wa\.me|whatsapp/i.test(href)) logClick('whatsapp', a);
   }, true);
 
-  // כפתורים שפותחים וואטסאפ דרך window.open (כרטיסי ערים, בועת וואטסאפ ועוד)
+  // כפתורים שפותחים וואטסאפ דרך window.open (כרטיסי ערים, בועת וואטסאפ, הערת שבת)
   var originalOpen = window.open;
   window.open = function (url) {
     try {
       if (/wa\.me|whatsapp/i.test(String(url))) {
         if (skipNextWhatsapp) skipNextWhatsapp = false;
-        else logClick('whatsapp');
+        else logClick('whatsapp', Date.now() - lastClickTime < 2000 ? lastClickEl : null);
       }
     } catch (e) {}
     return originalOpen.apply(window, arguments);
