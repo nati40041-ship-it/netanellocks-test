@@ -114,6 +114,19 @@
 
   function logClick(type, el) { send({ kind: 'click', type: type, button: buttonLabel(el) }); }
 
+  // Google Ads + Analytics לכפתורי וואטסאפ שלא נספרים במעקב הרגיל של הדף
+  // (בועת וואטסאפ, הערת שבת, כרטיסי ערים – נפתחים דרך window.open – ושליחת הטופס).
+  // קישורי wa.me ו-tel: רגילים כבר נספרים בקוד שבראש כל עמוד, ולכן לא נספרים כאן שוב.
+  var ADS_WHATSAPP = 'AW-18236884391/ZCGVCLeV7b0dEKeLg_hD';
+  var GA_ID = 'G-B4R1P4HWGD';
+  function reportWhatsapp(method) {
+    try {
+      if (typeof window.gtag !== 'function') return;
+      window.gtag('event', 'conversion', { send_to: ADS_WHATSAPP });
+      window.gtag('event', 'contact_click', { method: method, send_to: GA_ID });
+    } catch (e) {}
+  }
+
   // הלחיצה האחרונה – כדי לדעת איזה כפתור פתח וואטסאפ דרך window.open
   var lastClickEl = null, lastClickTime = 0;
 
@@ -133,8 +146,14 @@
   window.open = function (url) {
     try {
       if (/wa\.me|whatsapp/i.test(String(url))) {
-        if (skipNextWhatsapp) skipNextWhatsapp = false;
-        else logClick('whatsapp', Date.now() - lastClickTime < 2000 ? lastClickEl : null);
+        if (skipNextWhatsapp) {
+          // הטופס: הפנייה כבר נשמרה בגיליון הפניות – רק מדווחים לגוגל
+          skipNextWhatsapp = false;
+          reportWhatsapp('form');
+        } else {
+          logClick('whatsapp', Date.now() - lastClickTime < 2000 ? lastClickEl : null);
+          reportWhatsapp('whatsapp');
+        }
       }
     } catch (e) {}
     return originalOpen.apply(window, arguments);
